@@ -1,0 +1,15 @@
+Job closed: {{job_title}}
+=========================
+
+Hi {{name}},
+
+The job "{{job_title}}" at {{company}} has been closed, so your application is no longer being considered.
+
+Keep exploring — there are more opportunities waiting.
+
+Find more jobs: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

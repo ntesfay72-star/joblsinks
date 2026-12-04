@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title data-i18n="admin.nav.currencies">currencies</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body data-page="currencies">
+  <div class="admin-shell">
+    <aside id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-main">
+      <header id="admin-topbar"></header>
+      <main class="admin-content" id="main">
+        <h1 data-i18n="admin.nav.currencies"></h1>
+        <div class="toolbar"><button id="add" class="btn btn-sm" type="button" data-i18n="currency.add"></button>
+          <button id="refresh" class="btn btn-ghost btn-sm" type="button" data-i18n="currency.refreshApi"></button></div>
+        <div class="table-wrap"><table class="data"><thead><tr>
+          <th scope="col" data-i18n="currency.code"></th><th scope="col" data-i18n="currency.name"></th><th scope="col" data-i18n="currency.symbol"></th>
+          <th scope="col" data-i18n="currency.rate"></th><th scope="col" data-i18n="admin.col.status"></th><th scope="col" data-i18n="currency.inUse"></th><th scope="col" data-i18n="admin.col.actions"></th>
+        </tr></thead><tbody id="rows"></tbody></table></div>
+        <p class="muted small" data-i18n="currency.rateHint"></p>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

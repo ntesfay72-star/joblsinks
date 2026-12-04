@@ -1,0 +1,15 @@
+Verify your email address
+=========================
+
+Hi {{name}},
+
+Welcome to {{site_name}}! Please confirm your email address to activate your account and apply for jobs.
+
+This link is valid for 24 hours.
+
+Verify email: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

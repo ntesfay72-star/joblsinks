@@ -1,0 +1,15 @@
+Your account role changed
+=========================
+
+Hi {{name}},
+
+Your account role has been changed to: {{role}}.
+
+Sign in again to see the new options available to you.
+
+Open dashboard: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

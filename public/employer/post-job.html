@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Post a job · JOB LINKS</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" href="/assets/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/coffee-widget.css">
+</head>
+<body data-page="post-job">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <div class="page-head"><h1 id="page-title" data-i18n="employer.postTitle">Post a new job</h1></div>
+    <form id="job-form" class="card" novalidate>
+      <div id="form-error" class="field-error" role="alert"></div>
+      <div class="form-group"><label for="title" data-i18n="employer.jobTitle">Job title</label>
+        <input id="title" name="title" type="text" maxlength="190" required></div>
+      <div class="form-group"><label for="description" data-i18n="employer.description">Description</label>
+        <textarea id="description" name="description" style="min-height:200px" required></textarea></div>
+      <div class="form-row">
+        <div class="form-group"><label for="category_id" data-i18n="employer.category">Category</label>
+          <select id="category_id" name="category_id" required></select></div>
+        <div class="form-group"><label for="location" data-i18n="employer.location">Location</label>
+          <input id="location" name="location" type="text" maxlength="150" required></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label for="currency" data-i18n="currency.label">Currency</label>
+          <select id="currency" name="currency"></select></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label for="salary_min" data-i18n="employer.salaryMin">Minimum salary</label>
+          <input id="salary_min" name="salary_min" type="number" min="0" step="50"></div>
+        <div class="form-group"><label for="salary_max" data-i18n="employer.salaryMax">Maximum salary</label>
+          <input id="salary_max" name="salary_max" type="number" min="0" step="50"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label for="job_type" data-i18n="employer.type">Job type</label>
+          <select id="job_type" name="job_type"></select></div>
+        <div class="form-group"><label for="experience_level" data-i18n="employer.level">Experience level</label>
+          <select id="experience_level" name="experience_level"></select></div>
+      </div>
+      <section class="card" style="margin:16px 0;padding:16px;background:var(--surface-2, #f8fafc)">
+        <h2 style="font-size:1.1rem;margin:0 0 8px">WhatsApp contact</h2>
+        <p class="hint">Job seekers contact you directly on WhatsApp. Applications and CV uploads are not collected on JOB LINKS.</p>
+        <div class="form-group" id="whatsapp-field">
+          <label for="whatsapp_number">WhatsApp phone number</label>
+          <input id="whatsapp_number" name="whatsapp_number" type="tel" inputmode="tel" autocomplete="tel" required
+                 placeholder="e.g. +211 912 345 678 or 0912 345 678" maxlength="24" aria-describedby="whatsapp-help">
+          <div class="hint" id="whatsapp-help">Enter an international number (+211 912 345 678) or a South Sudan local number (0912 345 678). Local numbers are converted automatically.</div>
+        </div>
+      </section>
+      <div class="form-row">
+        <div class="form-group"><label for="deadline" data-i18n="employer.deadline">Job closing date</label>
+          <input id="deadline" name="deadline" type="date"></div>
+        <div data-edit-only class="form-group hidden"><span data-i18n="employer.statusLabel">Status</span> <span id="current-status"></span></div>
+      </div>
+      <div class="form-actions">
+        <button id="submit-btn" class="btn" type="submit" name="action" value="publish" data-i18n="employer.postBtn">Publish job</button>
+        <button class="btn btn-outline" type="submit" name="action" value="draft" data-i18n="employer.saveDraft">Save as draft</button>
+        <button class="btn btn-ghost hidden" type="submit" name="action" value="close" data-edit-only data-i18n="employer.closeJob">Close job</button>
+        <a class="btn btn-ghost" href="/employer/my-jobs.html" data-i18n="common.cancel">Cancel</a></div>
+    </form>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="/assets/js/employer.js"></script>
+</body>
+</html>

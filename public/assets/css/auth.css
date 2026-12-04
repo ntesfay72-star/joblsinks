@@ -1,0 +1,19 @@
+.auth-wrap { min-height: 70vh; display: flex; align-items: center; justify-content: center; }
+.auth-card { width: 100%; max-width: 440px; padding: 32px; }
+.auth-card h1 { text-align: center; margin-bottom: 4px; }
+.auth-card .subtitle { text-align: center; color: var(--muted); margin-bottom: 24px; }
+.auth-links { display: flex; justify-content: space-between; margin-top: 16px; font-size: 0.9rem; flex-wrap: wrap; gap: 8px; }
+.role-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.role-toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
+.role-toggle label { margin: 0; text-align: center; padding: 10px; border: 2px solid var(--border); border-radius: 10px; cursor: pointer; font-weight: 600; transition: all var(--transition); }
+.role-toggle input:checked + label { border-color: var(--primary); background: rgba(37, 99, 235, 0.08); color: var(--primary); }
+.role-toggle input:focus-visible + label { box-shadow: var(--focus); }
+.demo-box { margin-top: 20px; font-size: 0.8rem; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; color: var(--muted); }
+.auth-card.center { text-align: center; }
+.auth-card .big { font-size: 3rem; line-height: 1.1; margin-bottom: 8px; }
+.st-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
+
+#otp-panel { margin-top: 18px; }
+#otp-panel h2 { text-align: center; font-size: 1.25rem; margin-bottom: 8px; }
+#otp-panel input[name="otp"] { text-align: center; letter-spacing: .45em; font-size: 1.4rem; font-weight: 700; }
+#otp-panel .btn-secondary { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }

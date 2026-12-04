@@ -1,0 +1,31 @@
+# Apache: forward /api/* to the PHP API folder (one level above public/)
+# If your host allows it, simplest is to point an Alias at ../api:
+#   Alias /api /path/to/job-seeker-app/api
+# Otherwise the rewrite below works when the api/ folder is reachable.
+RewriteEngine On
+
+# HTTPS in production (uncomment)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+RewriteRule ^api/(.*)$ ../api/index.php [L,QSA]
+
+Header always set X-Frame-Options "DENY"
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; frame-src 'self' blob:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+# Service worker must be revalidated; static assets cache for a week
+<Files "sw.js">
+  Header set Cache-Control "no-cache"
+</Files>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>

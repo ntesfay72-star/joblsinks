@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title data-i18n="admin.nav.reports">reports</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body data-page="reports">
+  <div class="admin-shell">
+    <aside id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-main">
+      <header id="admin-topbar"></header>
+      <main class="admin-content" id="main">
+        <h1 data-i18n="admin.nav.reports"></h1>
+        <div class="toolbar"><select id="status" aria-label="Status"><option value="open" data-i18n="report.status.open"></option><option value="resolved" data-i18n="report.status.resolved"></option><option value="dismissed" data-i18n="report.status.dismissed"></option></select></div>
+        <div class="table-wrap"><table class="data"><thead><tr><th scope="col" data-i18n="admin.col.job"></th><th scope="col" data-i18n="admin.col.reason"></th><th scope="col" data-i18n="admin.col.reporter"></th><th scope="col" data-i18n="admin.col.date"></th><th scope="col" data-i18n="admin.col.actions"></th></tr></thead><tbody id="rows"></tbody></table><div id="pager" class="pager"></div></div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

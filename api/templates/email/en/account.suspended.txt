@@ -1,0 +1,15 @@
+Your account has been suspended
+===============================
+
+Hi {{name}},
+
+Your account has been suspended.
+
+Reason: {{reason}}
+
+If you think this is a mistake, contact us at {{support_email}}.
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

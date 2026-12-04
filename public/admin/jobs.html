@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title data-i18n="admin.nav.jobs">jobs</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body data-page="jobs">
+  <div class="admin-shell">
+    <aside id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-main">
+      <header id="admin-topbar"></header>
+      <main class="admin-content" id="main">
+        <h1 data-i18n="admin.nav.jobs"></h1>
+        <div id="tabs"></div>
+        <div class="toolbar"><input id="q" type="search" data-i18n-placeholder="admin.searchJobs" aria-label="Search">
+          <span class="bulk-bar hidden" id="bulk" role="group" aria-label="Bulk actions"><strong id="bulk-n"></strong>
+            <button class="btn btn-accent btn-sm" type="button" data-bulk="approve" data-i18n="admin.approve"></button>
+            <button class="btn btn-ghost btn-sm" type="button" data-bulk="reject" data-i18n="admin.reject"></button></span></div>
+        <div class="table-wrap"><table class="data"><thead><tr><th scope="col" class="chk"><input type="checkbox" id="sel-all" data-i18n-aria-label="admin.selectAll"></th><th scope="col" data-i18n="admin.col.job"></th><th scope="col" data-i18n="admin.col.company"></th><th scope="col" data-i18n="admin.col.status"></th><th scope="col" data-i18n="admin.col.views"></th><th scope="col" data-i18n="admin.col.date"></th><th scope="col" data-i18n="admin.col.actions"></th></tr></thead><tbody id="rows"></tbody></table><div id="pager" class="pager"></div></div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

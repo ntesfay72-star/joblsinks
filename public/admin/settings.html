@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title data-i18n="admin.nav.settings">settings</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body data-page="settings">
+  <div class="admin-shell">
+    <aside id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-main">
+      <header id="admin-topbar"></header>
+      <main class="admin-content" id="main">
+        <h1 data-i18n="admin.nav.settings"></h1>
+        <form id="settings-form">
+          <section class="panel"><h2 data-i18n="admin.siteSettings"></h2><div class="form-grid">
+            <div class="form-group"><label for="s-name" data-i18n="admin.set.siteName"></label><input id="s-name" name="site_name" maxlength="60" required></div>
+            <div class="form-group"><label for="s-logo" data-i18n="admin.set.logo"></label><input id="s-logo" name="logo_url" maxlength="250" placeholder="https://…"></div>
+            <div class="form-group"><label for="s-fav" data-i18n="admin.set.favicon"></label><input id="s-fav" name="favicon_url" maxlength="250" placeholder="https://…"></div>
+            <div class="form-group"><label for="s-semail" data-i18n="admin.set.supportEmail"></label><input id="s-semail" name="support_email" type="email" maxlength="190"></div>
+            <div class="form-group"><label for="s-sphone" data-i18n="admin.set.supportPhone"></label><input id="s-sphone" name="support_phone" maxlength="30"></div>
+            <div class="form-group"><label for="s-lang" data-i18n="admin.set.defaultLanguage"></label><select id="s-lang" name="default_language"><option value="en">English</option><option value="am">አማርኛ</option><option value="ti">ትግርኛ</option></select></div>
+          </div></section>
+          <section class="panel"><h2 data-i18n="admin.set.moneyTitle"></h2><div class="form-grid">
+            <div class="form-group"><label for="s-cur" data-i18n="admin.set.defaultCurrency"></label><select id="s-cur" name="default_currency"></select></div>
+            <div class="form-group"><label for="s-dcur" data-i18n="admin.set.donationCurrency"></label><select id="s-dcur" name="donation_currency"></select></div>
+            <div class="form-group"><label for="s-damt" data-i18n="admin.set.donationAmounts"></label><input id="s-damt" name="donation_amounts" placeholder="3,5,10"><div class="hint" data-i18n="admin.set.donationAmountsHint"></div></div>
+          </div></section>
+          <section class="panel"><h2 data-i18n="admin.set.uploadsTitle"></h2><div class="form-grid">
+            <div class="form-group"><label for="s-mb" data-i18n="admin.set.maxResume"></label><input id="s-mb" name="max_resume_mb" type="number" min="1" max="20"></div>
+            <div class="form-group"><span class="label" data-i18n="admin.set.fileTypes"></span>
+              <label class="check"><input type="checkbox" name="ft" value="pdf"> PDF</label> <label class="check"><input type="checkbox" name="ft" value="doc"> DOC</label> <label class="check"><input type="checkbox" name="ft" value="docx"> DOCX</label></div>
+            <div class="form-group"><label for="s-jobs" data-i18n="admin.set.maxJobs"></label><input id="s-jobs" name="max_jobs_per_employer" type="number" min="1"></div>
+          </div></section>
+          <section class="panel"><h2 data-i18n="admin.set.flagsTitle"></h2><div class="form-grid">
+            <label class="check"><input type="checkbox" name="enable_recommendations"> <span data-i18n="admin.set.recs"></span></label>
+            <label class="check"><input type="checkbox" name="enable_weekly_digest"> <span data-i18n="admin.set.digest"></span></label>
+            <label class="check"><input type="checkbox" name="allow_employer_registration"> <span data-i18n="admin.set.employerReg"></span></label>
+            <label class="check"><input type="checkbox" name="require_email_verification"> <span data-i18n="admin.set.requireVerify"></span></label>
+            <label class="check"><input type="checkbox" name="auto_approve"> <span data-i18n="admin.set.autoApprove"></span></label>
+            <label class="check"><input type="checkbox" name="maintenance_mode"> <span data-i18n="admin.set.maintenance"></span></label>
+          </div></section>
+          <section class="panel"><h2 data-i18n="admin.set.emailTitle"></h2><div class="form-grid">
+            <div class="form-group"><label for="s-eph" data-i18n="admin.set.emailPerHour"></label><input id="s-eph" name="email_per_user_hour" type="number" min="1" max="1000"></div>
+            <div class="form-group"><label for="s-epd" data-i18n="admin.set.emailPerDay"></label><input id="s-epd" name="email_daily_limit" type="number" min="1" max="100000"><div class="hint" data-i18n="admin.set.emailPerDayHint"></div></div>
+            <div class="form-group"><label for="s-thr" data-i18n="admin.set.matchThreshold"></label><input id="s-thr" name="match_threshold" type="number" min="1" max="100"></div>
+          </div></section>
+          <button class="btn" type="submit" data-i18n="common.save"></button>
+        </form>
+        <section class="panel"><h2 data-i18n="admin.twofa.title"></h2><div id="twofa"></div></section>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

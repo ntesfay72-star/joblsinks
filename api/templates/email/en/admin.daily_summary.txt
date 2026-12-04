@@ -1,0 +1,15 @@
+Daily summary — {{date}}
+========================
+
+Hi {{name}},
+
+Here is the platform summary for {{date}}:
+
+{{{items_txt}}}
+
+Open admin panel: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

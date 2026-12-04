@@ -1,0 +1,13 @@
+Your account is active again
+============================
+
+Hi {{name}},
+
+Your account has been reactivated. You can sign in and use {{site_name}} again.
+
+Sign in: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

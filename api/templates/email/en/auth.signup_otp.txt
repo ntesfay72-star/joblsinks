@@ -1,0 +1,1 @@
+Your JobSeeker verification code\n\nUse this six-digit code to verify your email address:\n\n{{otp}}\n\nThis code expires in {{expires_minutes}} minutes. Do not share it with anyone.

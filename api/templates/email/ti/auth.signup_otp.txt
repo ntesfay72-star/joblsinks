@@ -1,0 +1,1 @@
+ናይ JobSeeker መረጋገጺ ኮድ\n\nኢመይል ኣድራሻኻ ንምርግጋጽ ነዚ ሽዱሽተ ኣሃዝ ዘለዎ ኮድ ተጠቐም፦\n\n{{otp}}\n\nThis code expires in {{expires_minutes}} minutes. Do not share it with anyone.

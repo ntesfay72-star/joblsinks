@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title data-i18n="admin.nav.analytics">analytics</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body data-page="analytics">
+  <div class="admin-shell">
+    <aside id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-main">
+      <header id="admin-topbar"></header>
+      <main class="admin-content" id="main">
+        <h1 data-i18n="admin.nav.analytics"></h1>
+        <div class="toolbar"><label for="range" class="sr-only">Range</label>
+          <select id="range"><option value="7">7</option><option value="30" selected>30</option><option value="90">90</option><option value="365">365</option></select>
+          <button id="export" class="btn btn-ghost btn-sm" type="button" data-i18n="admin.exportCsv"></button></div>
+        <div id="revenue" class="cards-row"></div>
+        <div class="chart-grid">
+          <section class="panel"><h2 data-i18n="analytics.registrations"></h2><div id="c-reg" class="chart"></div></section>
+          <section class="panel"><h2 data-i18n="analytics.applications"></h2><div id="c-app" class="chart"></div></section>
+          <section class="panel"><h2 data-i18n="analytics.topSkills"></h2><div id="c-skills" class="chart"></div></section>
+          <section class="panel"><h2 data-i18n="analytics.funnel"></h2><div id="funnel"></div></section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: joblink-web
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health.php
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: APP_URL
+        sync: false
+      - key: DATABASE_URL
+        fromDatabase:
+          name: joblink-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: TRUST_PROXY
+        value: "1"
+      - key: MAIL_DRIVER
+        value: log
+      - key: MAIL_SYNC
+        value: "0"
+databases:
+  - name: joblink-db
+    databaseName: joblink
+    user: joblink
+    plan: free

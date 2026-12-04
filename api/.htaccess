@@ -1,0 +1,30 @@
+# --- Front controller -------------------------------------------------------
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+# Pass the Authorization header through to PHP (needed for Bearer tokens on CGI/FPM)
+RewriteCond %{HTTP:Authorization} ^(.*)
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%1]
+
+# --- Gzip -------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE application/json text/plain text/css text/html application/javascript image/svg+xml
+</IfModule>
+
+# --- Security headers -------------------------------------------------------
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Content-Security-Policy "default-src 'none'; frame-ancestors 'none'"
+</IfModule>
+
+# --- Never expose internals -------------------------------------------------
+<FilesMatch "\.(env|sql|md|json|lock|log|cache|gz)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^(composer\.json)$">
+  Require all denied
+</FilesMatch>

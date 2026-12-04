@@ -1,0 +1,13 @@
+Complete your profile ({{percent}}% done)
+=========================================
+
+Hi {{name}},
+
+Your profile is {{percent}}% complete. Add your photo, skills and resume to stand out and get better job matches.
+
+Complete profile: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

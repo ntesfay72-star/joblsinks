@@ -1,0 +1,46 @@
+/* Reusable bottom sheet (mobile) / off-canvas drawer (tablet). Markup is created by js/bottom-sheet.js:
+   <div class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="…" data-variant="sheet|drawer">
+     <div class="bottom-sheet__backdrop"></div>
+     <div class="bottom-sheet__panel">
+       <div class="bottom-sheet__grab"><span class="bottom-sheet__handle"></span></div>
+       <header class="bottom-sheet__header"><h2 id="…">Title</h2><button class="bottom-sheet__close">×</button></header>
+       <div class="bottom-sheet__body"></div>
+       <footer class="bottom-sheet__footer"></footer>
+     </div>
+   </div> */
+.bottom-sheet { position: fixed; inset: 0; z-index: 9500; display: flex; align-items: flex-end; justify-content: center; }
+.bottom-sheet__backdrop { position: absolute; inset: 0; background: rgba(15, 23, 42, 0.55); opacity: 0; transition: opacity 0.2s ease; }
+.bottom-sheet__panel {
+  position: relative; width: 100%; max-width: 640px; max-height: 88vh; max-height: 88dvh; display: flex; flex-direction: column;
+  background: var(--surface); color: var(--text); border-radius: 16px 16px 0 0; box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.3);
+  transform: translateY(100%); transition: transform 0.25s ease; will-change: transform; overscroll-behavior: contain;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.bottom-sheet.is-open .bottom-sheet__backdrop { opacity: 1; }
+.bottom-sheet.is-open .bottom-sheet__panel { transform: translateY(0); }
+.bottom-sheet.is-dragging .bottom-sheet__panel { transition: none; }
+.bottom-sheet.is-dragging .bottom-sheet__backdrop { transition: none; }
+.bottom-sheet__grab { padding: 10px 0 2px; cursor: grab; touch-action: none; display: flex; justify-content: center; }
+.bottom-sheet__handle { width: 40px; height: 4px; border-radius: 4px; background: var(--border); }
+.bottom-sheet__header { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 16px 10px; border-bottom: 1px solid var(--border); touch-action: none; }
+.bottom-sheet__header h2 { margin: 0; font-size: 1.1rem; }
+.bottom-sheet__close { min-width: 44px; min-height: 44px; border: none; background: none; font-size: 1.6rem; line-height: 1; color: var(--muted); cursor: pointer; border-radius: 8px; }
+.bottom-sheet__body { overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 8px 16px; flex: 1; min-height: 0; overscroll-behavior: contain; }
+.bottom-sheet__footer { display: flex; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--border); background: var(--surface); position: sticky; bottom: 0; }
+.bottom-sheet__footer:empty { display: none; }
+.bottom-sheet__footer .btn { min-height: 44px; }
+.bottom-sheet__footer .btn-primary-grow { flex: 1; }
+
+/* Tablet: slides in from the side as an off-canvas drawer */
+.bottom-sheet[data-variant="drawer"] { align-items: stretch; justify-content: flex-start; }
+.bottom-sheet[data-variant="drawer"] .bottom-sheet__panel { max-width: 380px; width: 86vw; max-height: none; height: 100%; border-radius: 0 16px 16px 0; transform: translateX(-100%); box-shadow: 10px 0 40px rgba(0, 0, 0, 0.3); }
+[dir="rtl"] .bottom-sheet[data-variant="drawer"] { justify-content: flex-end; }
+.bottom-sheet[data-variant="drawer"].is-open .bottom-sheet__panel { transform: translateX(0); }
+.bottom-sheet[data-variant="drawer"] .bottom-sheet__grab { display: none; }
+
+body.has-sheet { overflow: hidden; touch-action: none; }
+body.has-sheet .bottom-sheet__body { touch-action: pan-y; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bottom-sheet__panel, .bottom-sheet__backdrop { transition: none !important; }
+}

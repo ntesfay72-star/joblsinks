@@ -1,0 +1,27 @@
+.coffee-fab {
+  position: fixed; inset-inline-end: 20px; bottom: 20px; width: 60px; height: 60px; border-radius: 50%;
+  border: none; cursor: pointer; font-size: 28px; line-height: 1;
+  background: linear-gradient(135deg, #ffdd00, #fbbf24); color: #1f2937;
+  box-shadow: 0 6px 18px rgba(251, 191, 36, 0.55); z-index: 9999;
+  animation: coffee-pulse 2.4s infinite; transition: transform 0.2s ease;
+}
+.coffee-fab:hover { transform: scale(1.08) rotate(-6deg); }
+.coffee-fab:focus-visible { outline: 3px solid #1f2937; outline-offset: 3px; }
+@keyframes coffee-pulse {
+  0% { box-shadow: 0 6px 18px rgba(251, 191, 36, 0.55), 0 0 0 0 rgba(251, 191, 36, 0.55); }
+  70% { box-shadow: 0 6px 18px rgba(251, 191, 36, 0.55), 0 0 0 18px rgba(251, 191, 36, 0); }
+  100% { box-shadow: 0 6px 18px rgba(251, 191, 36, 0.55), 0 0 0 0 rgba(251, 191, 36, 0); }
+}
+.coffee-body .big { font-size: 3rem; }
+.coffee-amounts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 16px 0 12px; }
+.coffee-amount { border: 2px solid var(--border); background: var(--surface); color: var(--text); border-radius: 10px; padding: 10px 0; font: inherit; font-weight: 700; cursor: pointer; transition: all 0.15s ease; }
+.coffee-amount:hover { border-color: #fbbf24; }
+.coffee-amount[aria-pressed="true"] { background: linear-gradient(135deg, #ffdd00, #fbbf24); border-color: #f59e0b; color: #1f2937; }
+.coffee-custom { text-align: start; margin-bottom: 16px; }
+.coffee-pay { width: 100%; background: linear-gradient(135deg, #ffdd00, #fbbf24); color: #1f2937; border: none; border-radius: 12px; padding: 12px; font: inherit; font-weight: 700; font-size: 1rem; cursor: pointer; transition: transform 0.15s ease; }
+.coffee-pay:hover { transform: translateY(-1px); }
+.coffee-pay:disabled { opacity: 0.6; cursor: wait; }
+.coffee-error { color: var(--danger); font-size: 0.85rem; min-height: 1.2em; margin-bottom: 8px; }
+@media (max-width: 480px) { .coffee-fab { inset-inline-end: 14px; bottom: 14px; } }
+.coffee-body { text-align: center; padding-block: 8px; }
+.coffee-sheet .coffee-pay { flex: 1; min-height: 48px; }

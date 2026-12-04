@@ -1,0 +1,13 @@
+Application update: {{job_title}}
+=================================
+
+Hi {{name}},
+
+Application status: {{status}}\n{{status_message}}
+
+View details: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

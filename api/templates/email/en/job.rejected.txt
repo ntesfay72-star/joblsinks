@@ -1,0 +1,17 @@
+Your job was not approved: {{job_title}}
+========================================
+
+Hi {{name}},
+
+Your job "{{job_title}}" was not approved.
+
+Reason: {{reason}}
+
+You can edit the job and submit it again.
+
+Edit job: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

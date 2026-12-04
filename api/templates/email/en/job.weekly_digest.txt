@@ -1,0 +1,15 @@
+Your job matches this week ({{count}})
+======================================
+
+Hi {{name}},
+
+Here are the new jobs that match your skills:
+
+{{{items_txt}}}
+
+See all jobs: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

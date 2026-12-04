@@ -1,0 +1,13 @@
+{{subject_text}}
+================
+
+Hi {{name}},
+
+{{{message_txt}}}
+
+Open {{site_name}}: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

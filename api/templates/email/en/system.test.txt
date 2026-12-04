@@ -1,0 +1,18 @@
+Test email from {{site_name}}
+=============================
+
+Hi {{name}},
+
+This is a test email. If you can read it, your SMTP configuration works.
+
+Amharic sample: ሰላም ልዑል! ይህ የሙከራ መልእክት ነው።
+Tigrinya sample: ሰላም! እዚ መርመሪ መልእኽቲ እዩ።
+
+Sent at {{time}}.
+
+Open {{site_name}}: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

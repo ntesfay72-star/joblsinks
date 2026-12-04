@@ -1,0 +1,32 @@
+.stat-grid { display: grid; gap: 16px; grid-template-columns: 1fr; margin-bottom: 24px; }
+@media (min-width: 640px) { .stat-grid { grid-template-columns: repeat(3, 1fr); } }
+.stat { display: flex; flex-direction: column; gap: 4px; }
+.stat .value { font-size: 2rem; font-weight: 700; color: var(--primary); }
+.stat .label { color: var(--muted); font-size: 0.9rem; }
+.progress { height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin-top: 8px; }
+.progress > span { display: block; height: 100%; background: linear-gradient(90deg, var(--primary), var(--accent)); transition: width 0.6s ease; }
+
+.table-wrap { overflow-x: auto; }
+table.data { width: 100%; border-collapse: collapse; }
+table.data th, table.data td { text-align: start; padding: 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+table.data th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+table.data tr:hover td { background: var(--surface-2); }
+
+.page-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.quick-links { display: flex; gap: 12px; flex-wrap: wrap; }
+.profile-grid { display: grid; gap: 24px; grid-template-columns: 1fr; }
+@media (min-width: 1024px) { .profile-grid { grid-template-columns: 2fr 1fr; } }
+.applicant { border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; background: var(--surface); }
+.applicant header { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.applicant .cover { white-space: pre-wrap; background: var(--surface-2); padding: 10px 12px; border-radius: 8px; font-size: 0.9rem; margin: 8px 0; }
+.applicant .row-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.applicant select { width: auto; }
+
+/* Employer My Jobs performance summary */
+.employer-summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; margin:0 0 18px; }
+.employer-summary:empty { display:none; }
+.employer-summary .stat { padding:18px; display:flex; flex-direction:column; gap:6px; }
+.employer-summary .stat .value { font-size:1.65rem; font-weight:700; }
+.employer-summary .stat .label { color:var(--muted,#64748b); font-size:.875rem; }
+.site-credit { margin:.35rem 0 0; font-size:.82rem; color:var(--muted,#64748b); text-align:center; }
+.site-credit strong { color:inherit; }

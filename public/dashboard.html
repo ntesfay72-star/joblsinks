@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · JOB LINKS</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" href="/assets/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/coffee-widget.css">
+</head>
+<body data-page="dashboard" data-title-key="dashboard.title">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <div class="page-head">
+      <div><h1 data-i18n="dashboard.title">Dashboard</h1><p id="welcome" class="muted"></p></div>
+      <div class="quick-links">
+        <a class="btn" href="/index.html" data-i18n="nav.searchJobs">Search Jobs</a>
+        <a class="btn btn-ghost" href="/profile.html" data-i18n="nav.profile">Profile</a>
+      </div>
+    </div>
+    <section id="stat-grid" class="stat-grid" aria-live="polite"></section>
+    <h2 data-i18n="dashboard.recent">Recent applications</h2>
+    <div id="recent" class="card"></div>
+    <h2 data-i18n="dashboard.recommended">Recommended for you</h2>
+    <div id="recs" class="card"></div>
+    <h2 data-i18n="dashboard.recentlyViewed">Recently viewed</h2>
+    <div id="recent-viewed" class="card"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="/assets/js/profile.js"></script>
+</body>
+</html>

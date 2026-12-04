@@ -1,0 +1,5 @@
+# Uploaded resumes are never served directly; they are streamed through the API
+# after an authorization check.
+Require all denied
+php_flag engine off
+Options -Indexes -ExecCGI

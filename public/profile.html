@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile · JOB LINKS</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" href="/assets/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/coffee-widget.css">
+  <link rel="stylesheet" href="/assets/css/bottom-sheet.css">
+</head>
+<body data-page="profile" data-title-key="profile.title">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <div class="page-head"><h1 data-i18n="profile.title">My profile</h1></div>
+    <div class="profile-grid">
+      <form id="profile-form" class="card" novalidate>
+        <div class="form-row">
+          <div class="form-group"><label for="name" data-i18n="profile.name">Full name</label>
+            <input id="name" name="name" type="text" maxlength="120" required autocomplete="name"></div>
+          <div class="form-group"><label for="email" data-i18n="profile.email">Email</label>
+            <input id="email" name="email" type="email" disabled></div>
+        </div>
+        <div class="form-group"><label for="phone" data-i18n="profile.phone">Phone</label>
+          <input id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel"></div>
+        <div class="form-group"><label for="bio" data-i18n="profile.bio">About me</label>
+          <textarea id="bio" name="bio" maxlength="2000"></textarea></div>
+        <div class="form-group"><label for="skills" data-i18n="profile.skills">Skills</label>
+          <input id="skills" name="skills" type="text" maxlength="2000">
+          <div class="hint" data-i18n="profile.skillsHint">Comma separated</div></div>
+        <div data-only="employer" class="hidden">
+          <div class="form-group"><label for="company_name" data-i18n="profile.company">Company name</label>
+            <input id="company_name" name="company_name" type="text" maxlength="150"></div>
+          <div class="form-group"><label for="company_description" data-i18n="profile.companyDescription">About the company</label>
+            <textarea id="company_description" name="company_description" maxlength="2000"></textarea></div>
+          <div class="form-group"><label for="website" data-i18n="profile.website">Website</label>
+            <input id="website" name="website" type="url" maxlength="255" placeholder="https://"></div>
+        </div>
+        <button class="btn" type="submit" data-i18n="common.save">Save changes</button>
+      </form>
+
+      <aside>
+        <div class="card" style="margin-bottom:16px">
+          <h3 data-i18n="profile.photo">Photo</h3>
+          <div id="avatar-box"></div>
+          <form id="avatar-form" novalidate><input id="avatar-file" name="avatar" type="file" accept="image/png,image/jpeg,image/webp" aria-label="Photo">
+            <button class="btn btn-outline btn-sm" type="submit" data-i18n="common.upload">Upload</button></form>
+        </div>
+        <div class="card" style="margin-bottom:16px">
+          <h3 data-i18n="profile.completion">Profile completion</h3>
+          <div class="stat"><span class="value" id="completion-value">0%</span></div>
+          <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="completion-bar" style="width:0"></span></div>
+          <ul id="checklist" class="checklist"></ul>
+        </div>
+        <div id="resume-box" class="card" data-only="seeker">
+          <h3 data-i18n="profile.resume">Resume</h3>
+          <p id="resume-status" class="muted"></p>
+          <button id="download-resume" class="btn btn-ghost btn-sm hidden" type="button" data-i18n="profile.downloadResume">Download current resume</button>
+          <form id="resume-form" style="margin-top:16px" novalidate>
+            <div class="form-group"><label for="resume-file" data-i18n="profile.uploadResume">Upload resume</label>
+              <input id="resume-file" name="resume" type="file" accept=".pdf,.doc,.docx">
+              <div class="hint" data-i18n="jobs.resume">Resume (PDF, DOC, DOCX – max 5MB)</div></div>
+            <button class="btn btn-outline btn-sm" type="submit" data-i18n="profile.uploadResume">Upload resume</button>
+          </form>
+          <div id="resume-preview"></div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="email-settings" class="card" aria-labelledby="es-title" style="margin-top:16px">
+      <h2 id="es-title" data-i18n="emailSettings.title">Email settings</h2>
+      <div class="es-current">
+        <div><span class="muted" data-i18n="emailSettings.current">Current email</span>
+          <strong id="es-email" dir="ltr"></strong> <span id="es-verified" class="badge"></span></div>
+        <p id="es-pending" class="muted hidden"></p>
+        <button id="es-resend" class="btn btn-outline btn-sm hidden" type="button" data-i18n="emailSettings.resend">Resend verification email</button>
+      </div>
+      <form id="es-change" class="es-change" novalidate>
+        <h3 data-i18n="emailSettings.changeTitle">Change email</h3>
+        <div class="form-row">
+          <div class="form-group"><label for="es-new" data-i18n="emailSettings.newEmail">New email address</label>
+            <input id="es-new" name="email" type="email" autocomplete="email" maxlength="190" required></div>
+          <div class="form-group"><label for="es-pass" data-i18n="emailSettings.password">Current password</label>
+            <input id="es-pass" name="password" type="password" autocomplete="current-password" required></div>
+        </div>
+        <p class="hint" data-i18n="emailSettings.changeHint">We will send a confirmation link to the new address. Your email only changes after you click it.</p>
+        <button class="btn btn-outline btn-sm" type="submit" data-i18n="emailSettings.changeBtn">Send confirmation</button>
+      </form>
+      <form id="es-prefs" novalidate>
+        <h3 data-i18n="emailSettings.notifTitle">Notifications</h3>
+        <div id="es-toggles" class="es-toggles"></div>
+        <div class="form-group" data-only="seeker"><label for="es-digest" data-i18n="emailSettings.digest">Job alerts frequency</label>
+          <select id="es-digest" name="digest_frequency"></select>
+          <div class="hint" data-i18n="emailSettings.digestHint">Instant sends a message when a new job matches your skills; daily and weekly send a summary.</div></div>
+        <div class="form-group"><label for="es-currency" data-i18n="currency.preferred">Preferred currency</label>
+          <select id="es-currency" name="currency"></select>
+          <div class="hint" data-i18n="currency.preferredHint">Salaries in other currencies are shown with an approximate conversion.</div></div>
+        <button class="btn" type="submit" data-i18n="common.save">Save changes</button>
+      </form>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="/assets/js/profile.js"></script>
+</body>
+</html>

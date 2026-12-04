@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title data-i18n="admin.nav.users">users</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body data-page="users">
+  <div class="admin-shell">
+    <aside id="admin-sidebar" aria-label="Admin navigation"></aside>
+    <div class="admin-main">
+      <header id="admin-topbar"></header>
+      <main class="admin-content" id="main">
+        <h1 data-i18n="admin.nav.users"></h1>
+        <div id="tabs"></div>
+        <div class="toolbar"><input id="q" type="search" data-i18n-placeholder="admin.searchUsers" aria-label="Search">
+          <select id="f-verified" aria-label="Verified"><option value="" data-i18n="admin.f.verifiedAny"></option><option value="1" data-i18n="admin.f.verified"></option><option value="0" data-i18n="admin.f.unverified"></option></select>
+          <select id="f-suspended" aria-label="Suspended"><option value="" data-i18n="admin.f.suspendedAny"></option><option value="1" data-i18n="admin.f.suspended"></option><option value="0" data-i18n="admin.f.notSuspended"></option></select>
+          <select id="f-bounced" aria-label="Bounced"><option value="" data-i18n="admin.f.bouncedAny"></option><option value="1" data-i18n="admin.f.bounced"></option><option value="0" data-i18n="admin.f.notBounced"></option></select>
+          <button id="export" class="btn btn-ghost btn-sm" type="button" data-i18n="admin.exportCsv"></button></div>
+        <div class="bulk-bar hidden" id="bulk" role="group" aria-label="Bulk actions"><strong id="bulk-n"></strong>
+          <button class="btn btn-ghost btn-sm" type="button" data-bulk="suspend" data-i18n="admin.suspend"></button>
+          <button class="btn btn-ghost btn-sm" type="button" data-bulk="reactivate" data-i18n="admin.unsuspend"></button>
+          <button class="btn btn-ghost btn-sm" type="button" data-bulk="mark_verified" data-i18n="admin.markVerified"></button>
+          <button class="btn btn-ghost btn-sm" type="button" data-bulk="force_reset" data-i18n="admin.forceReset"></button>
+          <button class="btn btn-ghost btn-sm super-only" type="button" data-bulk="email" data-i18n="admin.emailSelected"></button>
+          <button class="btn btn-danger btn-sm" type="button" data-bulk="delete" data-i18n="common.delete"></button></div>
+        <div class="table-wrap"><table class="data"><thead><tr><th scope="col" class="chk"><input type="checkbox" id="sel-all" data-i18n-aria-label="admin.selectAll"></th><th scope="col" data-i18n="admin.col.user"></th><th scope="col" data-i18n="admin.col.role"></th><th scope="col" data-i18n="admin.col.status"></th><th scope="col" data-i18n="admin.col.lastLogin"></th><th scope="col" data-i18n="admin.col.actions"></th></tr></thead><tbody id="rows"></tbody></table><div id="pager" class="pager"></div></div>
+      </main>
+    </div>
+  </div>
+  <script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

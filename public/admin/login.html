@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title data-i18n="admin.login">Admin login</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/dashboard.css">
+  <link rel="stylesheet" href="/assets/css/admin.css">
+</head>
+<body data-page="login">
+  <main class="login-box">
+    <div class="card" style="padding:24px">
+      <h1 data-i18n="admin.login"></h1>
+      <form id="auth-form" novalidate>
+        <div class="form-group"><label for="email" data-i18n="auth.email"></label><input id="email" name="email" type="email" autocomplete="username" required></div>
+        <div class="form-group"><label for="password" data-i18n="auth.password"></label><input id="password" name="password" type="password" autocomplete="current-password" required></div>
+        <div id="code-group" class="form-group hidden"><label for="code" data-i18n="admin.twofa.code"></label><input id="code" name="code" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></div>
+        <p id="form-error" class="error hidden" role="alert"></p>
+        <button class="btn btn-block" type="submit" data-i18n="auth.login"></button>
+      </form>
+    </div>
+  </main>
+  <script type="module" src="/assets/js/admin.js"></script>
+</body>
+</html>

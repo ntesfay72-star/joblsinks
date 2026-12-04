@@ -1,0 +1,13 @@
+Your email is verified
+======================
+
+Hi {{name}},
+
+Thanks! Your email address has been verified. You can now apply for jobs and receive notifications.
+
+Browse jobs: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

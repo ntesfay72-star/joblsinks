@@ -1,0 +1,13 @@
+Application received: {{job_title}}
+===================================
+
+Hi {{name}},
+
+Your application for {{job_title}} at {{company}} has been submitted. The employer will review it and you will be notified of any update.
+
+View my applications: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

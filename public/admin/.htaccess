@@ -1,0 +1,9 @@
+# Optional extra layer: HTTP Basic Auth in front of /admin (defence in depth; JWT login still applies).
+# 1. Create the password file OUTSIDE the web root:  htpasswd -c /etc/jobseeker/.htpasswd admin
+# 2. Uncomment and fix the path below.
+#AuthType Basic
+#AuthName "Admin area"
+#AuthUserFile /etc/jobseeker/.htpasswd
+#Require valid-user
+Options -Indexes
+Header always set X-Robots-Tag "noindex, nofollow"

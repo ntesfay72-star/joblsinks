@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Confirm your email · JOB LINKS</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" href="/assets/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/auth.css">
+  <link rel="stylesheet" href="/assets/css/coffee-widget.css">
+</head>
+<body data-title-key="auth.registerTitle">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main" class="auth-wrap">
+    <section class="card auth-card" aria-live="polite">
+      <div class="center" style="font-size:2rem" aria-hidden="true">✉️</div>
+      <h1>Verify your email address</h1>
+      <p class="subtitle">We sent a six-digit confirmation code to <strong id="otp-email"></strong>. Enter it below to activate your account.</p>
+      <p class="hint">The code expires in 10 minutes. Check your spam folder if you cannot find the email.</p>
+      <form id="otp-form" novalidate>
+        <div id="otp-error" class="field-error hidden" role="alert"></div>
+        <div class="form-group">
+          <label for="otp-code">Six-digit verification code</label>
+          <input id="otp-code" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" minlength="6" required autofocus>
+        </div>
+        <button class="btn btn-block" type="submit">Confirm email and continue</button>
+      </form>
+      <button id="resend-otp" class="btn btn-block btn-secondary" type="button" style="margin-top:10px">Resend verification code</button>
+      <p class="center" style="margin-top:16px"><a href="/register.html">Back to sign up</a></p>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="/assets/js/signup-otp.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+Thank you for your support ☕
+============================
+
+Hi {{name}},
+
+Thank you so much! We received your donation of {{amount}}.
+
+Receipt reference: {{receipt}}
+
+Your support helps keep the platform free for job seekers.
+
+Back to the site: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

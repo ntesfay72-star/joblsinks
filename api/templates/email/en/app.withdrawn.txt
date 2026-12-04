@@ -1,0 +1,13 @@
+Application withdrawn: {{job_title}}
+====================================
+
+Hi {{name}},
+
+{{applicant_name}} has withdrawn their application for "{{job_title}}".
+
+View applicants: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JOB LINKS</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" href="/assets/icons/icon-192.png">
+  <meta name="description" content="Find and apply for jobs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/coffee-widget.css">
+  <link rel="stylesheet" href="/assets/css/bottom-sheet.css">
+  <link rel="stylesheet" href="/assets/css/filters.css">
+</head>
+<body data-page="home" data-title-key="nav.home">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="hero hero--compact" aria-labelledby="hero-title">
+      <h1 id="hero-title" data-i18n="hero.title">Find your next opportunity</h1>
+      <p data-i18n="hero.subtitle">Search thousands of jobs, save the ones you like and apply in minutes.</p>
+    </section>
+
+    <section class="card" aria-label="Quick guide" style="margin:16px 0;padding:16px">
+      <h2 style="font-size:1.1rem;margin:0 0 10px">New here? Start in 3 easy steps</h2>
+      <div class="grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px">
+        <div><strong style="font-size:1.15rem">1. 🔎 Find a job</strong><p class="muted">Search by job title or location. Open a job to see the details.</p></div>
+        <div><strong style="font-size:1.15rem">2. 📄 Apply or chat</strong><p class="muted">Send your CV if required, or tap WhatsApp when the employer offers direct contact.</p></div>
+        <div><strong style="font-size:1.15rem">3. ⭐ Save jobs</strong><p class="muted">Save jobs you like so you can find them again later.</p></div>
+      </div>
+    </section>
+    <div class="feed-layout">
+      <aside id="filters" class="filters" data-mode="desktop" aria-label="Filters"></aside>
+      <div class="feed">
+        <div id="filters-toolbar" class="filters__toolbar" role="search"></div>
+        <div id="filter-chips" class="filter-chips" role="group"></div>
+        <div class="results-bar"><span id="results-count" aria-live="polite"></span></div>
+        <section id="job-grid" class="job-grid" aria-label="Jobs"></section>
+        <div id="scroll-sentinel" aria-hidden="true"></div>
+        <div class="center-row"><button id="load-more" class="btn btn-ghost hidden" type="button" data-i18n="common.loadMore">Load more</button></div>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="/assets/js/jobs.js"></script>
+</body>
+</html>

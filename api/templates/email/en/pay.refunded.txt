@@ -1,0 +1,15 @@
+Your donation was refunded
+==========================
+
+Hi {{name}},
+
+Your donation of {{amount}} has been refunded. It can take 5–10 business days to appear on your statement.
+
+Reference: {{receipt}}
+
+Back to the site: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

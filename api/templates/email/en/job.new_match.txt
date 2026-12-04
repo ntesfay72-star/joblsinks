@@ -1,0 +1,18 @@
+New job for you: {{job_title}} ({{score}}% match)
+=================================================
+
+Hi {{name}},
+
+A new job matches your profile ({{score}}% match):
+
+{{job_title}}
+{{company}} · {{location}}
+
+Why it matches: {{reason}}
+
+View job: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

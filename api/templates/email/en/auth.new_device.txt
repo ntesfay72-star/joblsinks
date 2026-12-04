@@ -1,0 +1,20 @@
+New sign-in to your account
+===========================
+
+Hi {{name}},
+
+We noticed a sign-in to your account from a new device or location:
+
+IP address: {{ip}}
+Browser: {{browser}}
+Location (approx.): {{city}}
+Time: {{time}}
+
+If this was you, no action is needed. If not, reset your password right away.
+
+Secure my account: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

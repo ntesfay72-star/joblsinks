@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Confirm your email · JOB LINKS</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" href="/assets/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/auth.css">
+</head>
+<body data-title-key="auth.registerTitle">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main" class="auth-wrap">
+    <section class="card auth-card center" aria-live="polite">
+      <div class="big" aria-hidden="true">✉️</div>
+      <h1>Check your email</h1>
+      <p class="subtitle">We sent a confirmation link to <strong id="pending-email"></strong>.</p>
+      <div class="card" style="margin:14px 0;padding:16px;text-align:left;background:var(--surface-2, #f8fafc)">
+        <h2 style="font-size:1.05rem;margin:0 0 10px">Next step: open your Gmail inbox</h2>
+        <ol style="padding-left:22px;line-height:1.8;margin:0">
+          <li>Tap the button below to open Gmail.</li>
+          <li>Find the email from <strong>JOB LINKS</strong>.</li>
+          <li>Open it and tap <strong>Verify email</strong>.</li>
+          <li>Come back here and sign in.</li>
+        </ol>
+        <p class="hint">No email? Check Spam or Promotions, or use “Resend confirmation link”. The link expires after 24 hours.</p>
+        <a class="btn btn-block" style="margin-top:10px" href="https://mail.google.com/mail/u/0/#inbox" target="_blank" rel="noopener noreferrer">Open Gmail inbox</a>
+      </div>
+      <p class="hint">If you use another email app, open that app and look for the JOB LINKS confirmation email.</p>
+      <div id="pending-error" class="field-error hidden" role="alert"></div>
+      <div id="pending-success" class="hint hidden" role="status"></div>
+      <button id="resend-link" class="btn btn-block" type="button">Resend confirmation link</button>
+      <p class="center" style="margin-top:16px"><a href="/login.html">Already confirmed? Log in</a></p>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="/assets/js/verify-pending.js"></script>
+</body>
+</html>

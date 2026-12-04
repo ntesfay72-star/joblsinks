@@ -1,0 +1,15 @@
+Job expires in 3 days: {{job_title}}
+====================================
+
+Hi {{name}},
+
+Your job "{{job_title}}" reaches its deadline on {{deadline}}.
+
+Extend the deadline if you are still hiring.
+
+Manage job: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

@@ -1,0 +1,15 @@
+New applicant for {{job_title}}
+===============================
+
+Hi {{name}},
+
+{{applicant_name}} has applied for your job "{{job_title}}".
+
+Review the application, resume and cover letter in your dashboard.
+
+View applicant: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}

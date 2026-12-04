@@ -1,0 +1,13 @@
+Your job was approved: {{job_title}}
+====================================
+
+Hi {{name}},
+
+Good news! Your job "{{job_title}}" has been approved and is now visible to job seekers.
+
+View job: {{cta_url}}
+
+--
+You're receiving this because you have an account on {{site_name}}.
+Manage notification preferences: {{prefs_url}}
+Unsubscribe: {{unsubscribe_url}}
