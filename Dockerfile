@@ -14,7 +14,7 @@ RUN apt-get update \
 WORKDIR /var/www/html
 
 # Install Composer dependencies
-COPY composer.json composer.lock ./
+COPY composer.json ./
 
 RUN php -r "copy('https://getcomposer.org/installer', '/tmp/composer-setup.php');" \
     && php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=composer \
