@@ -7,15 +7,16 @@ RUN apt-get update \
         unzip \
         libzip-dev \
         libpq-dev \
-    && docker-php-ext-install pdo pdo_pgsql \
+    && docker-php-ext-install pdo_pgsql \
     && a2enmod rewrite headers expires deflate \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /var/www/html
 
-# Install Composer dependencies
-COPY composer.json ./
+# Copy Composer dependency files
+COPY composer.json composer.lock ./
 
+# Install production dependencies using the lock file
 RUN php -r "copy('https://getcomposer.org/installer', '/tmp/composer-setup.php');" \
     && php /tmp/composer-setup.php --install-dir=/usr/local/bin --filename=composer \
     && rm /tmp/composer-setup.php \
